@@ -1,0 +1,44 @@
+name: 💡 Idea
+description: Suggest something for JS Spec to build or improve.
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Jess reads every one. Good ones get copied into the private JS Spec backlog and prioritised from P0 (drop everything) to P4 (just for fun).
+        Please don't include passwords, personal details or anything private. This repository is public.
+  - type: input
+    id: summary
+    attributes:
+      label: The idea in one line
+      placeholder: "A dark-mode toggle on the Matsumi board"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of JS Spec?
+      options:
+        - jsspec.uk (the website)
+        - Matsumi (lap-time board)
+        - Tune
+        - Garage Draft
+        - Radar / SF Radar
+        - The hub
+        - Something new
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it be useful?
+      description: What problem does it solve, or what would it make better?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else?
+      description: How you imagine it working, examples, links.
